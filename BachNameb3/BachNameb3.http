@@ -1,0 +1,6 @@
+@BachNameb3_HostAddress = http://localhost:5026
+
+GET {{BachNameb3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
